@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialCanvas - Discover AI, Tech & Brands</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1>SocialCanvas</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#explore">Explore</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <button class="cta-button">Get Started</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">A World of Links & Curated Software Updates</h1>
+                <p class="hero-subtitle">Discover cutting-edge AI tools, emerging technologies, and innovative brands in one curated platform</p>
+                <div class="hero-buttons">
+                    <button class="primary-button">Start Exploring</button>
+                    <button class="secondary-button">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="card ai">AI</div>
+                    <div class="card tech">Tech</div>
+                    <div class="card brands">Brands</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Explore Three Worlds</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon ai-icon">🤖</div>
+                        <h3>AI Innovation</h3>
+                        <p>Discover the latest AI tools, models, and breakthroughs shaping the future of technology</p>
+                        <a href="#ai-links" class="feature-link">Explore AI →</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon tech-icon">⚡</div>
+                        <h3>New Technology</h3>
+                        <p>Stay ahead with cutting-edge software updates, frameworks, and emerging tech trends</p>
+                        <a href="#tech-links" class="feature-link">Explore Tech →</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon brands-icon">✨</div>
+                        <h3>Innovative Brands</h3>
+                        <p>Connect with forward-thinking brands and companies driving digital transformation</p>
+                        <a href="#brands-links" class="feature-link">Explore Brands →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="links-section" id="ai-links">
+            <div class="container">
+                <h2 class="section-title">AI Innovation Hub</h2>
+                <div class="links-grid">
+                    <div class="link-card" data-category="ai" data-url="https://openai.com/chatgpt" data-title="ChatGPT" data-description="Revolutionary conversational AI that understands and generates human-like text with unprecedented accuracy and creativity." data-features="Natural language processing, Code generation, Creative writing, Problem solving">
+                        <div class="link-icon">🤖</div>
+                        <h4>ChatGPT</h4>
+                        <p>Revolutionary AI chatbot</p>
+                        <span class="link-tag">OpenAI</span>
+                    </div>
+                    <div class="link-card" data-category="ai" data-url="https://midjourney.com" data-title="Midjourney" data-description="AI-powered art generator that creates stunning, unique images from text descriptions with artistic flair and creative interpretation." data-features="Text-to-image generation, Artistic styles, High-resolution output, Community gallery">
+                        <div class="link-icon">🎨</div>
+                        <h4>Midjourney</h4>
+                        <p>AI art generation platform</p>
+                        <span class="link-tag">Creative AI</span>
+                    </div>
+                    <div class="link-card" data-category="ai" data-url="https://github.com/features/copilot" data-title="GitHub Copilot" data-description="AI pair programmer that helps you write code faster by suggesting entire lines or blocks of code as you type." data-features="Code completion, Multiple languages, Context-aware suggestions, IDE integration">
+                        <div class="link-icon">💻</div>
+                        <h4>GitHub Copilot</h4>
+                        <p>AI-powered coding assistant</p>
+                        <span class="link-tag">Developer Tool</span>
+                    </div>
+                    <div class="link-card" data-category="ai" data-url="https://runway.ml" data-title="Runway ML" data-description="Creative AI platform for video editing, image generation, and multimedia content creation with cutting-edge machine learning models." data-features="Video editing, Image generation, Real-time collaboration, Creative tools">
+                        <div class="link-icon">🎬</div>
+                        <h4>Runway ML</h4>
+                        <p>AI video & image creation</p>
+                        <span class="link-tag">Creative Suite</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="links-section" id="tech-links">
+            <div class="container">
+                <h2 class="section-title">Technology Frontier</h2>
+                <div class="links-grid">
+                    <div class="link-card" data-category="tech" data-url="https://nextjs.org" data-title="Next.js 14" data-description="The React framework for production with server-side rendering, static site generation, and powerful developer experience." data-features="App Router, Server Components, Edge Runtime, TypeScript support">
+                        <div class="link-icon">⚡</div>
+                        <h4>Next.js 14</h4>
+                        <p>React framework for production</p>
+                        <span class="link-tag">Frontend</span>
+                    </div>
+                    <div class="link-card" data-category="tech" data-url="https://supabase.com" data-title="Supabase" data-description="Open source Firebase alternative with PostgreSQL database, authentication, instant APIs, and real-time subscriptions." data-features="PostgreSQL database, Authentication, Real-time, Edge functions">
+                        <div class="link-icon">🔥</div>
+                        <h4>Supabase</h4>
+                        <p>Open source Firebase alternative</p>
+                        <span class="link-tag">Backend</span>
+                    </div>
+                    <div class="link-card" data-category="tech" data-url="https://tailwindcss.com" data-title="Tailwind CSS" data-description="Utility-first CSS framework for rapidly building custom user interfaces with pre-built classes and responsive design." data-features="Utility classes, Responsive design, Customization, Dark mode">
+                        <div class="link-icon">🎨</div>
+                        <h4>Tailwind CSS</h4>
+                        <p>Utility-first CSS framework</p>
+                        <span class="link-tag">Styling</span>
+                    </div>
+                    <div class="link-card" data-category="tech" data-url="https://bun.sh" data-title="Bun" data-description="Fast all-in-one JavaScript runtime, bundler, test runner, and package manager designed for speed and developer experience." data-features="Fast runtime, Built-in bundler, Package manager, Test runner">
+                        <div class="link-icon">🚀</div>
+                        <h4>Bun</h4>
+                        <p>Fast JavaScript runtime</p>
+                        <span class="link-tag">Runtime</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="links-section" id="brands-links">
+            <div class="container">
+                <h2 class="section-title">Innovation Brands</h2>
+                <div class="links-grid">
+                    <div class="link-card" data-category="brands" data-url="https://stripe.com" data-title="Stripe" data-description="Leading payment processing platform for online businesses with powerful APIs, global reach, and comprehensive financial tools." data-features="Payment processing, Global coverage, Developer APIs, Financial tools">
+                        <div class="link-icon">💳</div>
+                        <h4>Stripe</h4>
+                        <p>Online payment processing</p>
+                        <span class="link-tag">FinTech</span>
+                    </div>
+                    <div class="link-card" data-category="brands" data-url="https://vercel.com" data-title="Vercel" data-description="Frontend cloud platform for deploying and scaling web applications with instant global CDN and seamless Git integration." data-features="Global CDN, Git integration, Serverless functions, Analytics">
+                        <div class="link-icon">🌐</div>
+                        <h4>Vercel</h4>
+                        <p>Frontend cloud platform</p>
+                        <span class="link-tag">Deployment</span>
+                    </div>
+                    <div class="link-card" data-category="brands" data-url="https://notion.so" data-title="Notion" data-description="All-in-one workspace for notes, tasks, wikis, and databases that combines the flexibility of documents with the power of databases." data-features="Note-taking, Database, Collaboration, Templates">
+                        <div class="link-icon">📝</div>
+                        <h4>Notion</h4>
+                        <p>All-in-one workspace</p>
+                        <span class="link-tag">Productivity</span>
+                    </div>
+                    <div class="link-card" data-category="brands" data-url="https://linear.app" data-title="Linear" data-description="Modern issue tracking and project management tool built for high-performance teams with focus on speed and simplicity." data-features="Issue tracking, Project management, Team collaboration, Integrations">
+                        <div class="link-icon">📊</div>
+                        <h4>Linear</h4>
+                        <p>Modern issue tracking</p>
+                        <span class="link-tag">Project Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Curated Links</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">AI Tools</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Daily</div>
+                        <div class="stat-label">Updates</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Tech Brands</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Explore?</h2>
+                    <p>Join thousands of innovators discovering the next big thing in AI, technology, and digital brands</p>
+                    <button class="primary-button large">Start Your Journey</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>SocialCanvas</h3>
+                    <p>Curating the future of technology</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Explore</h4>
+                        <a href="#">AI Tools</a>
+                        <a href="#">Tech Updates</a>
+                        <a href="#">Brands</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Privacy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SocialCanvas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for link details -->
+    <div id="linkModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon"></div>
+                <h3 class="modal-title"></h3>
+                <span class="modal-tag"></span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-description"></p>
+                <div class="modal-features">
+                    <h4>Key Features:</h4>
+                    <ul class="features-list"></ul>
+                </div>
+                <div class="modal-actions">
+                    <a href="#" target="_blank" class="visit-button">Visit Website</a>
+                    <button class="share-button">Share Link</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
